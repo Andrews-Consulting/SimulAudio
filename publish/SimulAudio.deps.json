@@ -1,0 +1,110 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0/win-x64",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {},
+    ".NETCoreApp,Version=v9.0/win-x64": {
+      "SimulAudio/1.0.0": {
+        "dependencies": {
+          "Naudio.core": "2.2.1.0",
+          "Naudio": "2.2.1.0",
+          "Naudio.midi": "2.2.1.0",
+          "Naudio.wasapi": "2.2.1.0",
+          "Naudio.Winforms": "2.2.1.0",
+          "Naudio.winmm": "2.2.1.0"
+        },
+        "runtime": {
+          "SimulAudio.dll": {}
+        }
+      },
+      "Naudio.core/2.2.1.0": {
+        "runtime": {
+          "Naudio.core.dll": {
+            "assemblyVersion": "2.2.1.0",
+            "fileVersion": "2.2.1.0"
+          }
+        }
+      },
+      "Naudio/2.2.1.0": {
+        "runtime": {
+          "Naudio.dll": {
+            "assemblyVersion": "2.2.1.0",
+            "fileVersion": "2.2.1.0"
+          }
+        }
+      },
+      "Naudio.midi/2.2.1.0": {
+        "runtime": {
+          "Naudio.midi.dll": {
+            "assemblyVersion": "2.2.1.0",
+            "fileVersion": "2.2.1.0"
+          }
+        }
+      },
+      "Naudio.wasapi/2.2.1.0": {
+        "runtime": {
+          "Naudio.wasapi.dll": {
+            "assemblyVersion": "2.2.1.0",
+            "fileVersion": "2.2.1.0"
+          }
+        }
+      },
+      "Naudio.Winforms/2.2.1.0": {
+        "runtime": {
+          "Naudio.Winforms.dll": {
+            "assemblyVersion": "2.2.1.0",
+            "fileVersion": "2.2.1.0"
+          }
+        }
+      },
+      "Naudio.winmm/2.2.1.0": {
+        "runtime": {
+          "Naudio.winmm.dll": {
+            "assemblyVersion": "2.2.1.0",
+            "fileVersion": "2.2.1.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SimulAudio/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Naudio.core/2.2.1.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Naudio/2.2.1.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Naudio.midi/2.2.1.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Naudio.wasapi/2.2.1.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Naudio.Winforms/2.2.1.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Naudio.winmm/2.2.1.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

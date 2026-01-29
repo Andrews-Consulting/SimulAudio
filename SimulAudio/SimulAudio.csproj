@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <RollForward>LatestMinor</RollForward>
+  </PropertyGroup>
+<ItemGroup>
+  <reference Include="NAudio.dll" ><HintPath>naudio\Naudio.dll</HintPath></reference>
+  <reference Include="NAudio.Core.dll" ><HintPath>naudio\Naudio.core.dll</HintPath></reference>
+  <reference Include="NAudio.Wasapi.dll" ><HintPath>naudio\Naudio.wasapi.dll</HintPath></reference>
+  <reference Include="NAudio.Winforms.dll" ><HintPath>naudio\Naudio.Winforms.dll</HintPath></reference>
+  <reference Include="NAudio.WinMM.dll" ><HintPath>naudio\Naudio.winmm.dll</HintPath></reference>
+  <reference Include="NAudio.Midi.dll" ><HintPath>naudio\Naudio.midi.dll</HintPath></reference>
+</ItemGroup>
+</Project>
